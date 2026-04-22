@@ -1,0 +1,147 @@
+@charset "UTF-8";
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: black;
+    text-align: center;
+    padding: 15px;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: url("https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b") center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.7);
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.overlay h2 {
+    font-size: 2.5em;
+}
+
+button {
+    margin-top: 10px;
+    padding: 12px 25px;
+    border: none;
+    background: #e63946;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff4d5a;
+    transform: scale(1.05);
+}
+
+/* SEÇÕES */
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* SERVIÇOS */
+.servicos ul {
+    list-style: none;
+    padding: 0;
+}
+
+.servicos li {
+    margin: 10px 0;
+}
+
+/* PLANOS */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.destaque {
+    border: 2px solid red;
+    transform: scale(1.05);
+}
+
+/* GALERIA */
+.imagens {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.imagens img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: green;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    text-align: center;
+    padding: 10px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+    .hero {
+        height: 70vh;
+    }
+
+    .overlay h2 {
+        font-size: 1.8em;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 80%;
+    }
+
+}
